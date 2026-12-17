@@ -4,6 +4,22 @@ Documents produits pendant mon **BTS Services Informatiques aux Organisations** 
 
 Le code source des projets principaux est dans des dépôts dédiés, indiqués ci-dessous.
 
+## 🌳 Branches par projet
+
+Chaque projet dispose également de sa propre branche, avec un README et seulement ses documents :
+
+| Projet | Branche |
+|---|---|
+| Application Android | [`projet/android`](https://github.com/Walid1506/Projets-SIO/tree/projet/android) |
+| Application C# | [`projet/csharp`](https://github.com/Walid1506/Projets-SIO/tree/projet/csharp) |
+| GSB (documentation PHP) | [`projet/gsb-php`](https://github.com/Walid1506/Projets-SIO/tree/projet/gsb-php) |
+| Site d'un bar | [`projet/site-bar`](https://github.com/Walid1506/Projets-SIO/tree/projet/site-bar) |
+| Fresh Kicks | [`projet/fresh-kicks`](https://github.com/Walid1506/Projets-SIO/tree/projet/fresh-kicks) |
+| GLPI | [`projet/glpi`](https://github.com/Walid1506/Projets-SIO/tree/projet/glpi) |
+| Stage 1 (Mairie de Mamoudzou) | [`projet/stage-1`](https://github.com/Walid1506/Projets-SIO/tree/projet/stage-1) |
+| Stage 2 (VNP-WEB) | [`projet/stage-2`](https://github.com/Walid1506/Projets-SIO/tree/projet/stage-2) |
+| Veille technologique | [`projet/veille`](https://github.com/Walid1506/Projets-SIO/tree/projet/veille) |
+
 ## Développement d'applications
 
 ### Application GSB : PHP MVC et API REST (travail d'équipe)
