@@ -1,80 +1,36 @@
-# Dossier de projets : BTS SIO
+# Dossier de compétences : BTS SIO
 
-Documents produits pendant mon **BTS Services Informatiques aux Organisations** : dossiers de conception, rapports de projets, rapports de stage et veille technologique.
+Rapports de stage et veille technologique du **BTS Services Informatiques aux Organisations** (option SLAM).
 
-Le code source des projets principaux est dans des dépôts dédiés, indiqués ci-dessous.
+Chaque projet mené pendant le BTS a maintenant son propre dépôt, ci-dessous.
 
-## 🌳 Branches par projet
+## 🚀 Projets du BTS
 
-Chaque projet dispose également de sa propre branche, avec un README et seulement ses documents :
+| Dépôt | Projet | Technologies |
+|---|---|---|
+| [ProjetPHP](https://github.com/Walid1506/ProjetPHP) | Application GSB (laboratoire) : MVC et API REST, en équipe. Code + dossier de conception complet dans `docs/` | PHP 8, MySQL, PDO, Bootstrap |
+| [App-Android-RDV](https://github.com/Walid1506/App-Android-RDV) | Application Android : prise de rendez-vous pour médecins | Android Studio, Java |
+| [App-CSharp-Labo](https://github.com/Walid1506/App-CSharp-Labo) | Application C# : gestion du personnel d'un laboratoire (en binôme) | C#, .NET, Windows Forms |
+| [Site-Bar](https://github.com/Walid1506/Site-Bar) | Site vitrine d'un bar à thème : HTML, CSS, Bootstrap, JS, PHP, SEO | HTML, CSS, Bootstrap, JS, PHP |
+| [Fresh-Kicks](https://github.com/Walid1506/Fresh-Kicks) | Projet web Fresh Kicks | Web |
+| [Projet-GLPI](https://github.com/Walid1506/Projet-GLPI) | Installation de GLPI et gestion de tickets | GLPI, administration système |
+| [SAE15](https://github.com/Walid1506/SAE15) | Collecte et analyse de données ouvertes (parkings de Montpellier) | Python |
 
-| Projet | Branche |
-|---|---|
-| Application Android | [`projet/android`](https://github.com/Walid1506/Projets-SIO/tree/projet/android) |
-| Application C# | [`projet/csharp`](https://github.com/Walid1506/Projets-SIO/tree/projet/csharp) |
-| GSB (documentation PHP) | [`projet/gsb-php`](https://github.com/Walid1506/Projets-SIO/tree/projet/gsb-php) |
-| Site d'un bar | [`projet/site-bar`](https://github.com/Walid1506/Projets-SIO/tree/projet/site-bar) |
-| Fresh Kicks | [`projet/fresh-kicks`](https://github.com/Walid1506/Projets-SIO/tree/projet/fresh-kicks) |
-| GLPI | [`projet/glpi`](https://github.com/Walid1506/Projets-SIO/tree/projet/glpi) |
-| Stage 1 (Mairie de Mamoudzou) | [`projet/stage-1`](https://github.com/Walid1506/Projets-SIO/tree/projet/stage-1) |
-| Stage 2 (VNP-WEB) | [`projet/stage-2`](https://github.com/Walid1506/Projets-SIO/tree/projet/stage-2) |
-| Veille technologique | [`projet/veille`](https://github.com/Walid1506/Projets-SIO/tree/projet/veille) |
+## 📄 Contenu de ce dépôt
 
-## Développement d'applications
+### Stages
 
-### Application GSB : PHP MVC et API REST (travail d'équipe)
-Code : [Walid1506/ProjetPHP](https://github.com/Walid1506/ProjetPHP)
-
-| Document | Contenu |
-|---|---|
-| [Cahier Agile](<ProjetPHP Doc/Cahier Agile.pdf>) · [BackLog](<ProjetPHP Doc/BackLog.pdf>) · [Calendrier](<ProjetPHP Doc/Calendrier.pdf>) | Gestion de projet agile |
-| [MLD et MCD](<ProjetPHP Doc/MLD et MCD.pdf>) | Modélisation de la base de données |
-| [Arborescence](<ProjetPHP Doc/Arborescence.pdf>) · [Schéma d'enchaînement des écrans](<ProjetPHP Doc/Schéma d'enchainement ecran.pdf>) | Conception des interfaces |
-| [Charte graphique](<ProjetPHP Doc/Charte graphique.pdf>) · [Mentions juridiques](<ProjetPHP Doc/Mentions juridiques.pdf>) | Identité visuelle et conformité |
-| [Code et captures](<ProjetPHP Doc/code+screen.pdf>) | Présentation du code et des écrans |
-
-### Application C# : gestion de laboratoire (en binôme)
-- [Rapport du projet](<Projet C#/ProjetC#-ALI  MESERGUE.pdf>)
-- [Sources (archive)](<Projet C#/Projet Labo -20250528T121459Z-1-001.zip>)
-
-### Application Android
-- [Rapport du projet](<Android Studio/Walid-Android.pdf>) ([autre version](<Projet Android/Walid-Android.pdf>))
-- [Sources Android Studio (archive)](<Android Studio/ProjetAndroid.zip>)
-
-## Développement web
-
-### Site d'un bar : progression HTML/CSS, Bootstrap, JavaScript, PHP
-| Étape | Document |
-|---|---|
-| Identité | [Charte graphique](<Site Bar/Charte Graphique.pdf>) · [Logo](<Site Bar/Logo Site.pdf>) |
-| HTML/CSS | [Rapport HTML](<Site Bar/rapport showbar 2 HTML.pdf>) · [Rapport HTML & CSS](<Site Bar/Rapport bar 2 HTML&CSS.pdf>) |
-| Bootstrap | [Rapport Bootstrap](<Site Bar/Rapport bar 2 bootstrap.pdf>) |
-| JavaScript | [Rapport JS](<Site Bar/Rapport bar JS.pdf>) |
-| PHP | [Rapport PHP](<Site Bar/Rapport site PHP.pdf>) |
-| Référencement | [Rapport SEO](<Site Bar/Rapport SEO Site.pdf>) |
-
-### Fresh Kicks
-- [Cahier des charges](<fresh/Cahier des charges Fresh Kicks.pdf>) · [Rapport](<fresh/Rapport Fresh Kicks.pdf>)
-
-## Support et infrastructure : GLPI
-
-- [Installation de GLPI](<GLPI/ALI_WALID Rapport installation GLPI.pdf>)
-- [Gestion de tickets](<GLPI/Activité Ticket GLPI ALI Walid.pdf>)
-- [Projet GLPI (SIO 2)](<GLPI/GLPI projet sio2.pdf>)
-
-## Stages
-
-### Stage 2 : VNP-WEB
-Voir aussi le site vitrine développé pour l'agence : [Walid1506/VNP-WEB](https://github.com/Walid1506/VNP-WEB)
+**Stage 2 — VNP-WEB** (développeur web, 2025-2026). Voir aussi le site vitrine réalisé : [Walid1506/VNP-WEB](https://github.com/Walid1506/VNP-WEB).
 
 - [Rapport de stage VNP-WEB](<Stage 2/Rapport de Stage VNP-WEB.pdf>)
-- Cahiers des charges : [site vitrine VNP-WEB](<Stage 2/Cahier des charges - Création complète d’un site vitrine performant pour VNP-WEB (1).pdf>) · [optimisation d'un site WordPress](<Stage 2/Cahier des charges - Optimisation et amélioration d’un site vitrine WordPress pour un expert data.pdf>)
-- Documents sur des sites clients : [domaine-masnou.fr](<Stage 2/domaine-masnou.fr ..pdf>) · [plongeepassion-laciotat.fr](<Stage 2/plongeepassion-laciotat.fr ..pdf>) · [vivezbougez.fr](<Stage 2/vivezbougez.fr ..pdf>) · [Carrousel](<Stage 2/Carrousel.pdf>)
+- Cahiers des charges clients : [création d'un site vitrine pour VNP-WEB](<Stage 2/Cahier des charges - Création complète d’un site vitrine performant pour VNP-WEB (1).pdf>) · [optimisation d'un site WordPress pour un expert data](<Stage 2/Cahier des charges - Optimisation et amélioration d’un site vitrine WordPress pour un expert data.pdf>)
+- Études de sites : [domaine-masnou.fr](<Stage 2/domaine-masnou.fr ..pdf>) · [plongeepassion-laciotat.fr](<Stage 2/plongeepassion-laciotat.fr ..pdf>) · [vivezbougez.fr](<Stage 2/vivezbougez.fr ..pdf>) · [Carrousel](<Stage 2/Carrousel.pdf>)
 
-### Stage 1
-Rapports : [1](<Stage/Rapport stage 1.pdf>) · [2](<Stage/Rapport stage 2.pdf>) · [3](<Stage/Rapport Stage 3.pdf>) · [4](<Stage/Rapport stage 4.pdf>) · [5](<Stage/Rapport de stage 5.pdf>)
+**Stage 1 — Mairie de Mamoudzou** (services informatiques, mai-juin 2024). Rapports hebdomadaires :
 
-## Veille technologique
+[1](<Stage/Rapport stage 1.pdf>) · [2](<Stage/Rapport stage 2.pdf>) · [3](<Stage/Rapport Stage 3.pdf>) · [4](<Stage/Rapport stage 4.pdf>) · [5](<Stage/Rapport de stage 5.pdf>)
+
+### Veille technologique
 
 - [Dossier de veille technologique](<Veille technologique/ALI Walid veille technologique.pdf>)
 
